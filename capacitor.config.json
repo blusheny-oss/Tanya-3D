@@ -1,0 +1,9 @@
+{
+  "appId": "com.tanya.rose",
+  "appName": "Для Тани",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#100808"
+  }
+}

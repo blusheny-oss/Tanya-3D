@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Для Тани</string>
+    <string name="title_activity_main">Для Тани</string>
+    <string name="package_name">com.tanya.rose</string>
+    <string name="custom_url_scheme">com.tanya.rose</string>
+</resources>
